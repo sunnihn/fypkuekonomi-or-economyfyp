@@ -1,0 +1,52 @@
+kode,ukuran,judul_di_kota,distrik,bentuk_3D,status,jumlah_angka,tahun_tersedia,sumber_utama
+A01,Jumlah pengguna internet,Offline Masih Jadi Pilihan?,audiens,barisan orang kecil,Lengkap,9,"2020, 2021, 2022, 2023, 2024, 2025, 2026",DataReportal
+A02,Identitas pengguna media sosial,"Satu Orang, Bisa Punya Berapa Akun?",audiens,barisan orang kecil,Lengkap,7,"2020, 2021, 2022, 2023, 2024, 2025, 2026",DataReportal
+A03,Penetrasi media sosial,Kayaknya Semua Orang Ada di Sosmed.,audiens,cincin persen,Lengkap,7,"2020, 2021, 2022, 2023, 2024, 2025, 2026",Statista
+A04,Durasi penggunaan mingguan,"Seminggu, Berapa Jam Hilang Buat Scroll?",audiens,jam,Sebagian,2,"2025, 2026","We Are Social, Meltwater"
+A05,Durasi penggunaan aplikasi harian,"Niatnya Lima Menit, Kok Betah Banget?",audiens,jam,Sebagian,2,2026,Statista
+A06,Jumlah platform digunakan per bulan,"Tutup Satu Aplikasi, Buka yang Lain.",audiens,kartu mengorbit,Sebagian,1,2026,"GWI, Meltwater"
+A07,Durasi kunjungan website,Mampir atau Malah Menetap?,audiens,jam,Sebagian,2,2026,"Statista, Similarweb"
+A08,Platform paling sering diakses,Aplikasi Mana yang Paling Sering Dibuka?,audiens,balok,Belum ditemukan,0,NA,APJII
+A09,Waktu aktif media sosial,Jam Tidur atau Jam Scroll?,audiens,jam 24 jam,Belum ditemukan,0,NA,Statista
+B01,Jangkauan iklan TikTok,Awalnya Cuma Mau Lihat FYP.,audiens,gedung (satu skala bersama),Sebagian,7,"2022, 2023, 2024, 2025, 2026","Statista, DataReportal"
+B02,Jangkauan iklan Instagram,"Story Orang Lain, Peluang Iklan Mereka.",audiens,gedung (satu skala bersama),Sebagian,6,"2022, 2023, 2024, 2025, 2026",DataReportal
+B03,Jangkauan iklan YouTube,"Satu Video Lagi, Katanya.",audiens,gedung (satu skala bersama),Sebagian,6,"2022, 2023, 2024, 2025, 2026",DataReportal
+B04,Jangkauan iklan Facebook,Katanya Udah Nggak Zaman?,audiens,gedung (satu skala bersama),Sebagian,6,"2022, 2023, 2024, 2025, 2026",DataReportal
+B05,Jangkauan iklan LinkedIn,Scroll Sambil Kelihatan Produktif.,audiens,gedung (satu skala bersama),Sebagian,6,"2022, 2023, 2024, 2025, 2026",DataReportal
+B06,Komposisi gender audiens,Siapa yang Sebenarnya Ada di Balik Layar?,audiens,balok,Sebagian,96,"2022, 2023, 2024, 2025, 2026",DataReportal
+B07,Pangsa referral traffic media sosial,Platform Mana yang Paling Sering Bikin Orang Klik Link?,audiens,balok,Sebagian,6,2026,Statcounter
+B08,Pangsa referral traffic media sosial (mobile),Semua Berawal dari Layar Sekecil Ini.,audiens,balok,Sebagian,8,"2023, 2026","Statista, Statcounter"
+B09,Pertumbuhan jangkauan audiens iklan,"Yang Lagi Naik, Siapa?",audiens,balok,Sebagian,41,"2023, 2024, 2025, 2026",DataReportal
+C01,Total belanja iklan,Sebegitu Besarnya Duit Buat Cari Perhatian?,iklan,menara,Sebagian,11,"2025, 2026",Statista
+C02,Belanja iklan berdasarkan format,Pengiklan Lebih Suka Bayar yang Mana?,iklan,balok,Sebagian,7,"2020, 2024",Statista
+C03,Pendapatan iklan internet,Ternyata Perhatian Punya Harga.,iklan,menara,Sebagian,6,2025,PwC
+C04,Pertumbuhan pendapatan iklan,"Kita Makin Sering Lihat Iklan, Pasarnya Gimana?",iklan,menara,Sebagian,11,"2025, 2026",PwC
+C05,Belanja iklan influencer,"Sekali Posting, Ada Bisnis di Baliknya.",iklan,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+C06,Belanja iklan live streaming,"Live Jualan, Ternyata Ada Pasar Iklannya.",iklan,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+C07,Belanja iklan retail media,Bahkan Marketplace Punya Bisnis Iklan.,iklan,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+C08,Belanja iklan direct messaging,"Chat Masuk, Peluang Bisnis Ikut Masuk.",iklan,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+C09,Pangsa impresi iklan berdasarkan industri,Industri Mana yang Paling Sering Muncul?,iklan,balok,Sebagian,14,"2025, 2026",Sensor Tower
+C10,GMV media online,"Bukan Cuma Konten, Ini Ekosistem Ekonomi.",iklan,menara,Sebagian,7,"2022, 2023, 2024, 2025","Google, Temasek, Bain"
+D01,Penetrasi internet per provinsi,Udah Merata atau Masih Ada yang Tertinggal?,wilayah,peta 3D provinsi,Sebagian,78,"2024, 2025",APJII
+D02,Minat pencarian TikTok (Google Trends),Daerah Mana yang Paling Penasaran Sama TikTok?,wilayah,peta 3D provinsi,Belum ditemukan,0,NA,Google Trends
+D03,Minat pencarian Instagram (Google Trends),Instagram Menarik Perhatian di Mana Aja?,wilayah,peta 3D provinsi,Belum ditemukan,0,NA,Google Trends
+D04,Minat pencarian YouTube (Google Trends),YouTube Dicari Paling Intens di Mana?,wilayah,peta 3D provinsi,Belum ditemukan,0,NA,Google Trends
+D05,Minat pencarian Facebook (Google Trends),Facebook Masih Dicari di Daerah Mana?,wilayah,peta 3D provinsi,Belum ditemukan,0,NA,Google Trends
+D06,Perbandingan minat pencarian platform,"Beda Daerah, Beda Minat Digital?",wilayah,peta 3D provinsi,Belum ditemukan,0,NA,Google Trends
+D07,Kecepatan unduh internet (Ookla),Internet Cepat Itu Belum Tentu Merata.,wilayah,batang kecepatan,Sebagian,3,2026,Ookla
+D08,Kecepatan unggah internet (Ookla),"Download Lancar, Upload Gimana?",wilayah,batang kecepatan,Belum ditemukan,0,NA,Ookla
+D09,Latensi internet (Ookla),Pantes Ngelag? Cek Dulu Latency-nya.,wilayah,batang kecepatan,Belum ditemukan,0,NA,Ookla
+D10,Pangsa impresi iklan per wilayah,Pengiklan Masih Fokus ke Kota Besar?,wilayah,balok,Sebagian,10,2026,Sensor Tower
+E01,Riset brand lewat media sosial,"Cari Review Dulu, Baru Percaya.",konsumen,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,"We Are Social, Meltwater"
+E02,Pembelian karena influencer,Katanya Racun TikTok. Datanya Gimana?,konsumen,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+E03,Motivasi menonton live commerce,Nonton Live karena Diskon atau Host-nya?,konsumen,balok,Sebagian,2,2024,Statista
+E04,Nilai pasar social commerce,Belanja Sekarang Nggak Harus Buka Marketplace Dulu.,konsumen,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+E05,Nilai pasar live commerce beauty,Skincare Pun Punya Panggung Sendiri.,konsumen,kerangka Menunggu Dataset,Terkunci (berbayar),0,NA,Statista
+E06,Penjualan FMCG online,"Sabun, Sampo, Skincare. Semua Ada Pasarnya.",konsumen,balok,Sebagian,22,"2022, 2025, 2026",Compas
+E07,"Preferensi konsumen, privasi, dan adopsi teknologi","Mau Serba Praktis, Tapi Data Pribadi Tetap Dijaga.",konsumen,balok,Sebagian,10,2025,PwC
+F01,Koneksi seluler,"Satu Orang, Bisa Punya Lebih dari Satu Nomor.",koneksi,barisan orang kecil,Lengkap,7,"2021, 2022, 2023, 2024, 2025, 2026","DataReportal, GSMA"
+F02,Pendapatan industri telekomunikasi,"Di Balik Sinyal, Ada Industri Besar.",koneksi,menara,Belum ditemukan,0,NA,PwC
+F03,Pendapatan layanan seluler,"Internet di HP, Bisnis di Belakangnya.",koneksi,menara,Sebagian,1,2025,PwC
+F04,Pelanggan seluler Telkomsel,Berapa Banyak yang Terhubung Lewat Telkomsel?,koneksi,barisan orang kecil,Lengkap,7,"2020, 2021, 2022, 2023, 2024, 2025",Telkom Annual Report
+F05,Pelanggan fixed broadband,Dari Sinyal HP ke Wi-Fi Rumah.,koneksi,barisan orang kecil,Lengkap,8,"2020, 2021, 2022, 2023, 2024, 2025","Telkom, APJII"
+F06,Pangsa koneksi mobile broadband,Koneksi Mobile Sudah Sejauh Mana?,koneksi,cincin persen,Sebagian,3,"2025, 2026",DataReportal
